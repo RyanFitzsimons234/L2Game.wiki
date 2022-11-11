@@ -1,8 +1,9 @@
 Welcome to the L2Game wiki!
 
-What is the game: Floppy Seagul, is an endless runner type game where you are a red square trying to maneuver around blue rectangles flying towards you on a horizontal axis.
+What is the game: Budget Flappy Bird, is an endless runner type game where you are a Blue bird trying to maneuver around pipes flying upwards at you.
 
-How do you win / lose: the objective is to accumulate points after enemies hit the back edge of the screen and try to achieve a higher score by surviving longer and you lose by hitting a blue rectangle which ends the game and displays a death screen with the player's name and score.
+How do you win / lose: the objective is to accumulate points after enemies leave the screen and you try to achieve a higher score by surviving longer. You lose by hitting one of the pipes which ends the game and displays a death screen with the player's name, score and difficulty played on.
+You move your player using the arrow keys.
 
 Variables
 
@@ -22,11 +23,7 @@ enemy
 
 Enemy variables
 
-enemyXpos,enemyYpos,
-
-enemySize,enemyXspeed
-
-,enemyYspeed
+enemyXpos, enemyYpos, enemySize, enemyXspeed, enemyYspeed
 
 Events
 
@@ -74,8 +71,15 @@ colorRect
 
 // draws rectangle gets x,y,w,h, color
 
+ColorText
+
+// creates a colored text with parameters 
+
 Describe 2 relevant implications Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity.
 aesthetic = ensuring the program doesn't look terrible and is easy on the user's eyes.
 
 explaining 2 relevant implications Functionality = This is to ensure the users can all consistently get the most out of the experience when using a game or program.
 aesthetic = this is to ensure the user can play the game properly without the looks ruining the experience
+
+Feedback - 
+Mrs Sales told me to make it so you can use numbers to choose a difficulty
