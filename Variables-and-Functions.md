@@ -13,6 +13,7 @@ imageAssests, background1, enemy1, endscreen1, playerSpiteNum, playerSpriteSheet
 Other variables:
 username, difficulty, pass, difficultyname, score, starting, playing, statsXsource, statsYsource, STATS_WIDTH(const), STATS_HEIGHT(const)
 
+
 Arrays:
 Enemies (hold multiple objects for enemy info)
 playerSpriteArray (holds the specific sprite the player is currently using)
