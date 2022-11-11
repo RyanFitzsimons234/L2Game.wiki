@@ -83,3 +83,8 @@ aesthetic = this is to ensure the user can play the game properly without the lo
 
 Feedback - 
 Mrs Sales told me to make it so you can use numbers to choose a difficulty
+
+
+Isaac told me to add brackets around telling the player to "not to have more than 10 characters for their username"
+
+
