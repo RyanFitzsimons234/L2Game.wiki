@@ -25,6 +25,7 @@ Enemy variables
 
 enemyXpos, enemyYpos, enemySize, enemyXspeed, enemyYspeed
 
+
 Events
 
 Keydown // runs keyPressed function
@@ -41,11 +42,11 @@ Mainloop // runs 20times per second basic runs game
 
 playerMove
 
-// if keypressed == true (eg left_key)
+// if keypressed == true (eg down_key)
 
-Then change playerXpos by playerXspeed
+Then change playerYpos by playerYspeed
 
-// same applies for vertrical movement by playerYpos and player Yspeed changes needed
+// same applies for horizontal movement where playerXpos is changed by the playerXspeed
 
 makeEnemy
 
@@ -63,7 +64,7 @@ moveEnemies
 
 //forEach loop through enemies array moving changing x and y pos
 
-// if enemy is out of bottom edge of canvas then move back to top and move down the screen again
+// if enemy is past the top of the canvas then move back to the bottom and move up the screen again
 
 // if touching player then set gamerun to false
 
@@ -80,6 +81,7 @@ aesthetic = ensuring the program doesn't look terrible and is easy on the user's
 
 explaining 2 relevant implications Functionality = This is to ensure the users can all consistently get the most out of the experience when using a game or program.
 aesthetic = this is to ensure the user can play the game properly without the looks ruining the experience
+
 
 Feedback - 
 Mrs Sales told me to make it so you can use numbers to choose a difficulty
